@@ -1,13 +1,12 @@
-# 📁 Structure du Dépôt
-— ArsenalAWS
+# 📁 Structure du Dépôt — ArsenalAWS
 
 <div align="center">
 
-**Organisation et organisation des fichiers du projet**
+**Organisation des fichiers du projet**
 
-[![Version](https://img.shields.io/badge/Version-1.0.0-brightgreen?style=for-the-badge&logo=git&logoColor=black)](#-historique-des-versions)
-[![Status](https://img.shields.io/badge/Status-Initiale-brightgreen?style=for-the-badge&logo=github&logoColor=white)](#)
-[![License](https://img.shields.io/badge/License-Apache_2.0-brighgreen?style=for-the-badge&logo=apache&logoColor=black)](LICENSE)
+[![Version](https://img.shields.io/badge/Version-1.1.0--pre--release-FF9900?style=for-the-badge&logo=git&logoColor=black)](#-historique-des-versions)
+[![Status](https://img.shields.io/badge/Status-Pre_release-orange?style=for-the-badge&logo=github&logoColor=white)](#)
+[![License](https://img.shields.io/badge/License-Apache_2.0-FF9900?style=for-the-badge&logo=apache&logoColor=black)](LICENSE)
 
 *Document de référence : toute évolution de l'arborescence doit être reflétée ici.*
 
@@ -20,24 +19,41 @@
 | # | Section | Contenu |
 |:---:|---------|---------|
 | 1 | [🌳 Arborescence](#-arborescence) | Vue complète du dépôt |
-| 2 | [📄 Description des fichiers](#-description-des-fichiers) | Rôle de chaque fichier |
-| 3 | [🧭 Conventions de nommage](#-conventions-de-nommage) | Règles d'organisation |
-| 4 | [🗺️ Évolutions prévues](#️-évolutions-prévues) | Roadmap structurelle |
-| 5 | [🕓 Historique des versions](#-historique-des-versions) | Changements par version |
+| 2 | [📂 Domaines outils](#-domaines-outils) | Les 8 dossiers de la v1.1.0 |
+| 3 | [📄 Description des fichiers](#-description-des-fichiers) | Rôle de chaque fichier |
+| 4 | [🧭 Conventions de nommage](#-conventions-de-nommage) | Règles d'organisation |
+| 5 | [🗺️ Évolutions prévues](#️-évolutions-prévues) | Roadmap structurelle |
+| 6 | [🕓 Historique des versions](#-historique-des-versions) | Changements par version |
 
 ---
 
 ## 🌳 Arborescence
 
-> **Version 1.0.0 — Initiale** : structure minimale avec le strict nécessaire.
+> **Version 1.1.0 pre-release** : ajout des 8 dossiers outils par domaine.
 
 ```text
 ArsenalAWS/
 │
 ├── README.md              # 📖 Documentation principale du projet
 ├── LICENSE                # 📜 Licence Apache-2.0
-└── docs/
-    ├── structure.md           # 📁 Ce fichier — organisation du dépôt
+├── structure.md           # 📁 Ce fichier — organisation du dépôt
+│
+├── defensive/             # 🛡️ Hardening, audit, inventaire
+│   └── README.md
+├── offensive/             # ⚔️ Pentest & attaque
+│   └── README.md
+├── purple-team/           # 🟣 Émulation adversaire
+│   └── README.md
+├── audit-continu/         # 🔄 Conformité & monitoring
+│   └── README.md
+├── dfir/                  # 🔍 Forensique & réponse à incident
+│   └── README.md
+├── devsecops/             # 💻 Sécurité du développement
+│   └── README.md
+├── audit-s3/              # 🪣 Audit des buckets S3
+│   └── README.md
+├── formation/             # 🎓 Apprentissage
+│   └── README.md
 │
 └── .github/               # ⚙️ Configuration et gouvernance GitHub
     ├── CONTRIBUTING.md    # 🤝 Guide de contribution
@@ -47,15 +63,35 @@ ArsenalAWS/
 
 ---
 
+## 📂 Domaines outils
+
+> Chaque domaine correspond à une section du README principal et contient ses fiches outils.
+
+| Dossier | Domaine | Couleur badge | Outils référencés |
+|---------|---------|---------------|-------------------|
+| `defensive/` | 🛡️ Défensif | `#232F3E` | Prowler · ScoutSuite · CloudMapper |
+| `offensive/` | ⚔️ Offensif | `#8B0000` | Pacu · CloudGoat |
+| `purple-team/` | 🟣 Purple Team | `#6A0DAD` | Atomic Red Team |
+| `audit-continu/` | 🔄 Audit continu | `#0055A4` | CloudCustodian · Pacbot |
+| `dfir/` | 🔍 DFIR | `#006400` | TrailScraper · CloudTracker |
+| `devsecops/` | 💻 DevSecOps | `#444444` | iam-lint · Checkov |
+| `audit-s3/` | 🪣 Audit S3 | `#FF9900` | — |
+| `formation/` | 🎓 Formation | `#0055A4` | — |
+
+Chaque dossier contient un `README.md` d'amorçage avec : badge du domaine, tableau des outils (fiches 🔜 à venir), et rappel des règles de contribution.
+
+---
+
 ## 📄 Description des fichiers
 
 > Chaque fichier a un rôle précis dans la gouvernance du projet.
 
 | Fichier | Emplacement | Rôle |
 |---------|-------------|------|
-| `README.md` | Racine | Présentation de l'Arsenal, sommaire, vue d'ensemble des domaines de sécurité AWS |
+| `README.md` | Racine | Présentation de l'Arsenal, sommaire, vue d'ensemble des domaines |
 | `LICENSE` | Racine | Texte intégral de la licence **Apache-2.0** |
-| `structure.md` | `docs/` | Documentation de l'organisation du dépôt (ce fichier) |
+| `structure.md` | Racine | Documentation de l'organisation du dépôt (ce fichier) |
+| `<domaine>/README.md` | 8 dossiers | Amorçage de chaque domaine outils (v1.1.0) |
 | `CONTRIBUTING.md` | `.github/` | Processus de contribution (fork → branche → PR → revue → merge) |
 | `SECURITY.md` | `.github/` | Procédure de divulgation responsable des failles |
 | `CODE_OF_CONDUCT.md` | `.github/` | Règles de comportement au sein de la communauté |
@@ -68,9 +104,9 @@ ArsenalAWS/
 
 | Élément | Convention | Exemple |
 |---------|------------|---------|
-| **Fichiers racine** | `MAJUSCULES.md` pour les fichiers de gouvernance | `README.md`, `LICENSE` |
-| **Dossiers de domaine** | Minuscules, tirets | `defensive/`, `purple-team/` |
-| **Documentation outil** | Un fichier `.md` par outil | `prowler.md`, `pacu.md` |
+| **Fichiers racine** | `MAJUSCULES.md` pour la gouvernance | `README.md`, `LICENSE` |
+| **Dossiers de domaine** | Minuscules, tirets | `defensive/`, `purple-team/`, `audit-continu/` |
+| **Documentation outil** | Un fichier `.md` par outil, minuscules, tirets | `prowler.md`, `atomic-red-team.md` |
 | **Workflows CI/CD** | `.github/workflows/<nom>.yml` | `lint-markdown.yml` |
 | **Langue** | Français pour tout le contenu | — |
 
@@ -82,20 +118,20 @@ ArsenalAWS/
 
 ```mermaid
 flowchart LR
-    A["📦 v1.0.0<br/>Initiale"]:::now --> B["📦 v1.1.0<br/>Dossiers outils"]:::next
+    A["📦 v1.0.0<br/>Initiale"]:::done --> B["📦 v1.1.0<br/>Dossiers outils"]:::now
     B --> C["📦 v1.2.0<br/>Workflows CI/CD"]:::future
     C --> D["📦 v2.0.0<br/>Docs par outil"]:::future
 
+    classDef done fill:#006400,stroke:#FFFFFF,color:#FFFFFF
     classDef now fill:#FF9900,stroke:#232F3E,stroke-width:2px,color:#232F3E,font-weight:bold
-    classDef next fill:#232F3E,stroke:#FF9900,color:#FFFFFF
     classDef future fill:#444444,stroke:#FFFFFF,color:#FFFFFF
 ```
 
-| Version | Évolution | Contenu ajouté |
-|---------|-----------|----------------|
-| `v1.1.0` | Dossiers outils par domaine | `defensive/`, `offensive/`, `purple-team/`, `audit-continu/`, `dfir/`, `devsecops/`, `audit-s3/`, `formation/` |
-| `v1.2.0` | Workflows GitHub Actions | CI/CD, lint Markdown, validation des liens |
-| `v2.0.0` | Documentation détaillée par outil | Un fichier `.md` par outil avec exemples d'utilisation |
+| Version | Évolution | Statut |
+|---------|-----------|--------|
+| `v1.1.0` | Dossiers outils par domaine (8 domaines) | 🟡 **Pre-release — en cours** |
+| `v1.2.0` | Workflows GitHub Actions (CI/CD, lint Markdown, validation des liens) | ⚪ Planifié |
+| `v2.0.0` | Documentation détaillée par outil (fiches complètes avec exemples) | ⚪ Planifié |
 
 ---
 
@@ -103,6 +139,7 @@ flowchart LR
 
 | Version | Date | Changements |
 |---------|------|-------------|
+| `1.1.0-pre` | 2026-11-30 | 📂 Ajout des 8 dossiers outils par domaine avec `README.md` d'amorçage chacun |
 | `1.0.0` | 2026-11-30 | 🎉 Structure initiale : `README.md`, `LICENSE`, `structure.md`, dossier `.github/` complet |
 
 ---
