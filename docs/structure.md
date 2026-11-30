@@ -1,12 +1,13 @@
-# 📁 Structure du Dépôt — ArsenalAWS
+# 📁 Structure du Dépôt
+— ArsenalAWS
 
 <div align="center">
 
 **Organisation et organisation des fichiers du projet**
 
-[![Version](https://img.shields.io/badge/Version-1.0.0-FF9900?style=for-the-badge&logo=git&logoColor=black)](#-historique-des-versions)
+[![Version](https://img.shields.io/badge/Version-1.0.0-brightgreen?style=for-the-badge&logo=git&logoColor=black)](#-historique-des-versions)
 [![Status](https://img.shields.io/badge/Status-Initiale-brightgreen?style=for-the-badge&logo=github&logoColor=white)](#)
-[![License](https://img.shields.io/badge/License-Apache_2.0-FF9900?style=for-the-badge&logo=apache&logoColor=black)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache_2.0-brighgreen?style=for-the-badge&logo=apache&logoColor=black)](LICENSE)
 
 *Document de référence : toute évolution de l'arborescence doit être reflétée ici.*
 
@@ -35,7 +36,8 @@ ArsenalAWS/
 │
 ├── README.md              # 📖 Documentation principale du projet
 ├── LICENSE                # 📜 Licence Apache-2.0
-├── structure.md           # 📁 Ce fichier — organisation du dépôt
+└── docs/
+    ├── structure.md           # 📁 Ce fichier — organisation du dépôt
 │
 └── .github/               # ⚙️ Configuration et gouvernance GitHub
     ├── CONTRIBUTING.md    # 🤝 Guide de contribution
@@ -53,7 +55,7 @@ ArsenalAWS/
 |---------|-------------|------|
 | `README.md` | Racine | Présentation de l'Arsenal, sommaire, vue d'ensemble des domaines de sécurité AWS |
 | `LICENSE` | Racine | Texte intégral de la licence **Apache-2.0** |
-| `structure.md` | Racine | Documentation de l'organisation du dépôt (ce fichier) |
+| `structure.md` | `docs/` | Documentation de l'organisation du dépôt (ce fichier) |
 | `CONTRIBUTING.md` | `.github/` | Processus de contribution (fork → branche → PR → revue → merge) |
 | `SECURITY.md` | `.github/` | Procédure de divulgation responsable des failles |
 | `CODE_OF_CONDUCT.md` | `.github/` | Règles de comportement au sein de la communauté |
