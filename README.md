@@ -1,18 +1,25 @@
 <div align="center">
 
 # 🛡️ ArsenalAWS
+### **AWS Sécurité**
+— *Défense · Offense · Audit* —
 
-### *AWS Sécurité — Défense · Offense · Audit*
+---
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge&logo=apache&logoColor=white)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com)
-[![Language](https://img.shields.io/badge/Language-Français-0055A4?style=for-the-badge&logo=translate&logoColor=white)](#)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge&logo=github&logoColor=white)](#-contribuer)
-[![Stars](https://badgen.net/github/stars/teremuhamblin/ArsenalAWS?style=for-the-badge&icon=github)](https://github.com/teremuhamblin/ArsenalAWS/stargazers)
-[![Last Commit](https://badgen.net/github/last-commit/teremuhamblin/ArsenalAWS?style=for-the-badge&icon=github)](https://github.com/teremuhamblin/ArsenalAWS/commits)
+[![License](https://img.shields.io/badge/License-Apache_2.0-FF9900?style=for-the-badge&logo=apache&logoColor=black)](LICENSE)
+
+[![Platform](https://img.shields.io/badge/Platform-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=black)](https://aws.amazon.com)
+
+[![Language](https://img.shields.io/badge/Language-Français-FF9900?style=for-the-badge&logo=translate&logoColor=black)](#)
+
+---
+
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge&logo=github&logoColor=red)](#-contribuer)
+
+[![Last Commit](https://badgen.net/github/last-commit/teremuhamblin/ArsenalAWS?style=for-the-badge&icon=github&logoColor=red)](https://github.com/teremuhamblin/ArsenalAWS/commits)
 
 **Boîte à outils complète pour la sécurité des environnements AWS**
-*Hardening · Pentest · Émulation adversaire · Conformité · Forensique · DevSecOps*
+* *Hardening · Pentest · Émulation adversaire · Conformité · Forensique · DevSecOps*
 
 </div>
 
@@ -20,7 +27,8 @@
 
 ## 📑 Sommaire
 
-> Navigation rapide — cliquez sur une section pour y accéder directement.
+> Navigation rapide
+— cliquez sur une section pour y accéder directement.
 
 | # | Section | Objectif | Outils clés |
 |:---:|---------|----------|-------------|
@@ -71,8 +79,7 @@ flowchart LR
 ## 🛡️ Défensif
 
 > **Objectif :** réduire la surface d'attaque et détecter les mauvaises configurations avant les attaquants.
-
-Hardening, évaluation de sécurité et inventaire des ressources AWS.
+- *Hardening, évaluation de sécurité et inventaire des ressources AWS*.
 
 | Outil | Usage |
 |-------|-------|
@@ -84,9 +91,8 @@ Hardening, évaluation de sécurité et inventaire des ressources AWS.
 
 ## ⚔️ Offensif
 
-> **Objectif :** simuler des attaques réelles pour valider les défenses en place.
-
-Pentest et attaque des environnements AWS.
+> **Objectif :** *simuler des attaques réelles pour valider les défenses en place*.
+- *Pentest et attaque des environnements AWS*.
 
 | Outil | Usage |
 |-------|-------|
@@ -98,10 +104,11 @@ Pentest et attaque des environnements AWS.
 ## 🟣 Purple Team — Émulation Adversaire
 
 > **Objectif :** combiner attaque et défense pour mesurer l'efficacité réelle des détections.
-
+```markdown
 - Exécution de techniques adversaires reproductibles avec **Atomic Red Team**.
 - Validation des règles de détection et des alertes CloudTrail / GuardDuty.
 - Boucle d'amélioration continue entre équipes offensive et défensive.
+```
 
 ```mermaid
 flowchart LR
@@ -117,10 +124,11 @@ flowchart LR
 ## 🔄 Audit de Sécurité Continu
 
 > **Objectif :** garantir une conformité permanente, pas seulement ponctuelle.
-
+```markdown
 - **CloudCustodian** — règles de gouvernance et remédiation automatisée.
 - **Pacbot** — plateforme de conformité et de suivi des violations.
 - Intégration possible en CI/CD pour un monitoring en temps réel.
+```
 
 ---
 
@@ -138,36 +146,39 @@ flowchart LR
 ## 💻 DevSecOps — Sécurité du Développement
 
 > **Objectif :** déplacer la sécurité en amont du cycle de développement (*shift-left*).
-
+```markdown
 - **iam-lint** — validation statique des politiques IAM.
 - **Checkov** — analyse Infrastructure-as-Code (Terraform, CloudFormation).
 - Intégration en pipeline : scan automatique à chaque *pull request*.
+```
 
 ---
 
 ## 🪣 Audit des Buckets S3
 
 > **Objectif :** éliminer la cause n°1 de fuites de données sur AWS.
-
+```markdown
 - Détection des buckets publics et des permissions trop permissives.
 - Vérification du chiffrement au repos et des politiques de cycle de vie.
 - Contrôle de l'activation des logs d'accès serveur et du versioning.
+```
 
 ---
 
 ## 🎓 Formation
 
 > **Objectif :** monter en compétence sur la sécurité AWS de façon pratique.
-
+```markdown
 - 📚 Ressources d'apprentissage et laboratoires guidés.
 - 🧪 Environnements d'entraînement sûrs (comptes sandbox dédiés).
 - 🏆 Exercices inspirés des certifications AWS Security Specialty.
+```
 
 ---
 
 ## 🤝 Contribuer
-
-> Les contributions sont **bienvenues** ! Envoyez une PR en veillant à ce que l'outil soit open source.
+> Les contributions sont **bienvenues** !
+Envoyez une PR en veillant à ce que l'outil soit open source.
 
 ```mermaid
 flowchart LR
@@ -179,11 +190,9 @@ flowchart LR
 ```
 
 **Bonnes pratiques :**
-```text
-- Documentez chaque outil ajouté (usage, prérequis, limites).
+- Documentez chaque outil ajouté (*usage, prérequis, limites*).
 - Respectez la structure des sections existantes.
-- Vérifiez que la licence de l'outil est compatible Apache-2.0.
-```
+- Vérifiez que la licence de l'outil est compatible *Apache-2.0*.
 
 ---
 
