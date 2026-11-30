@@ -30,7 +30,7 @@
 ## 📑 Sommaire
 
 > Navigation rapide — cliquez sur une section pour y accéder directement.
-> 📂 *Chaque domaine dispose désormais de son dossier dédié (v1.1.0).*
+> 📂 *Chaque domaine dispose de son dossier dédié (v1.1.0) · 🧰 Référentiel outils complet disponible.*
 
 | # | Section | Objectif | Outils clés | Dossier |
 |:---:|---------|----------|-------------|:-------:|
@@ -42,8 +42,9 @@
 | 6 | [💻 DevSecOps](#-devsecops--sécurité-du-développement) | Sécurité du code | Checkov · iam-lint | [`devsecops/`](devsecops/) |
 | 7 | [🪣 Audit S3](#-audit-des-buckets-s3) | Buckets S3 | — | [`audit-s3/`](audit-s3/) |
 | 8 | [🎓 Formation](#-formation) | Apprentissage | — | [`formation/`](formation/) |
-| 9 | [🤝 Contribuer](#-contribuer) | PR & open source | — | [`.github/`](.github/CONTRIBUTING.md) |
-| 10 | [📜 Licence](#-licence--copyright) | Apache-2.0 | — | [`LICENSE`](LICENSE) |
+| 9 | [🧰 Outils](#️-référentiel-outils) | Référentiel complet natif + open source | Security Hub · Prowler · Pacu | [`OUTILS.md`](OUTILS.md) |
+| 10 | [🤝 Contribuer](#-contribuer) | PR & open source | — | [`.github/`](.github/CONTRIBUTING.md) |
+| 11 | [📜 Licence](#-licence--copyright) | Apache-2.0 | — | [`LICENSE`](LICENSE) |
 
 ---
 
@@ -188,6 +189,24 @@ flowchart LR
 
 ---
 
+## 🧰 Référentiel Outils
+
+> **Objectif :** offrir une vue transversale de tous les outils, natifs AWS et open source, sur l'ensemble du cycle de vie de la sécurité cloud.
+- 📄 **Référentiel complet :** [`OUTILS.md`](OUTILS.md)
+
+| Domaine | Outil Natif Recommandé | Outil Open Source Recommandé |
+|---------|------------------------|------------------------------|
+| **Conformité** | AWS Security Hub | Prowler |
+| **IAM / Hardening** | IAM Access Analyzer | Cloudsplaining |
+| **Pentest** | N/A | Pacu & PMapper |
+| **Émulation** | N/A | Stratus Red Team |
+| **DevSecOps** | Amazon Inspector | Trivy & Gitleaks |
+| **Forensique** | Amazon Detective | AWS IR |
+
+> 📖 *Le détail de chaque outil (usage, prérequis, limites) est disponible dans* [`OUTILS.md`](OUTILS.md).
+
+---
+
 ## 🗂️ Structure du dépôt
 
 > Le dépôt est organisé en **8 domaines outils** depuis la v1.1.0 — détails complets dans [`structure.md`](structure.md).
@@ -196,7 +215,9 @@ flowchart LR
 ArsenalAWS/
 ├── README.md              # 📖 Vous êtes ici
 ├── LICENSE                # 📜 Apache-2.0
-├── structure.md           # 📁 Organisation du dépôt
+├── OUTILS.md              # 🧰 Référentiel complet des outils
+├── docs/                  # 📁 Documentation du dépôt
+     ├── structure.md      # 📁 Organisation du dépôt
 ├── defensive/             # 🛡️ Hardening, audit, inventaire
 ├── offensive/             # ⚔️ Pentest & attaque
 ├── purple-team/           # 🟣 Émulation adversaire
