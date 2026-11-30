@@ -1,7 +1,7 @@
 # 🛡️ Arsenal
 ### **AWS Sécurité**
 ```text
-**Outils pour la sécurité AWS**
+- **Outils pour la sécurité AWS**
 ```
 > **Défense · Offense · Audit**
 
@@ -67,8 +67,9 @@ Hardening, évaluation de sécurité et inventaire.
 ```
 
 ### 🤝 Contribuer
-Les contributions sont bienvenues ! Envoyez une PR en veillant à ce que l'outil soit open source.
-```flowchart LR
+* **Les contributions sont bienvenues** !
+* *Envoyez une PR en veillant à ce que l'outil soit open source*.
+```flowchart - LR
     A[Fork] --> B[Branche] --> C[Modification] --> D[PR] --> E[Revue] --> F[Merge ✅]
 ```
 
@@ -79,7 +80,9 @@ Les contributions sont bienvenues ! Envoyez une PR en veillant à ce que l'outil
 
 </div>
 
+---
+
 - **Distribué sous licence Apache-2.0**.
-    - *Crédit original* : **TheMadDoG.tmdg** ⭐
+- *Crédit original* : **TheMadDoG.tmdg** ⭐
 
 ---
