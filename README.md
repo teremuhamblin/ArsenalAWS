@@ -6,6 +6,8 @@
 
 ---
 
+[![Version](https://img.shields.io/badge/Version-1.1.0--pre--release-FF9900?style=for-the-badge&logo=git&logoColor=black)](structure.md)
+
 [![License](https://img.shields.io/badge/License-Apache_2.0-FF9900?style=for-the-badge&logo=apache&logoColor=black)](LICENSE)
 
 [![Platform](https://img.shields.io/badge/Platform-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=black)](https://aws.amazon.com)
@@ -14,7 +16,7 @@
 
 ---
 
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge&logo=github&logoColor=red)](#-contribuer)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge&logo=github&logoColor=red)](.github/CONTRIBUTING.md)
 
 [![Last Commit](https://badgen.net/github/last-commit/teremuhamblin/ArsenalAWS?style=for-the-badge&icon=github&logoColor=red)](https://github.com/teremuhamblin/ArsenalAWS/commits)
 
@@ -27,36 +29,39 @@
 
 ## 📑 Sommaire
 
-> Navigation rapide
-— cliquez sur une section pour y accéder directement.
+> Navigation rapide — cliquez sur une section pour y accéder directement.
+> 📂 *Chaque domaine dispose désormais de son dossier dédié (v1.1.0).*
 
-| # | Section | Objectif | Outils clés |
-|:---:|---------|----------|-------------|
-| 1 | [🛡️ Défensif](#️-défensif) | Hardening, audit, inventaire | Prowler · ScoutSuite |
-| 2 | [⚔️ Offensif](#️-offensif) | Pentest & attaque | Pacu · CloudGoat |
-| 3 | [🟣 Purple Team](#-purple-team--émulation-adversaire) | Émulation adversaire | Atomic Red Team |
-| 4 | [🔄 Audit continu](#-audit-de-sécurité-continu) | Conformité & monitoring | CloudCustodian |
-| 5 | [🔍 DFIR](#-forensique-et-réponse-à-incident-dfir) | Forensique & réponse | TrailScraper |
-| 6 | [💻 DevSecOps](#-devsecops--sécurité-du-développement) | Sécurité du code | Checkov · iam-lint |
-| 7 | [🪣 Audit S3](#-audit-des-buckets-s3) | Buckets S3 | — |
-| 8 | [🎓 Formation](#-formation) | Apprentissage | — |
-| 9 | [🤝 Contribuer](#-contribuer) | PR & open source | — |
-| 10 | [📜 Licence](#-licence--copyright) | Apache-2.0 | — |
+| # | Section | Objectif | Outils clés | Dossier |
+|:---:|---------|----------|-------------|:-------:|
+| 1 | [🛡️ Défensif](#️-défensif) | Hardening, audit, inventaire | Prowler · ScoutSuite | [`defensive/`](defensive/) |
+| 2 | [⚔️ Offensif](#️-offensif) | Pentest & attaque | Pacu · CloudGoat | [`offensive/`](offensive/) |
+| 3 | [🟣 Purple Team](#-purple-team--émulation-adversaire) | Émulation adversaire | Atomic Red Team | [`purple-team/`](purple-team/) |
+| 4 | [🔄 Audit continu](#-audit-de-sécurité-continu) | Conformité & monitoring | CloudCustodian | [`audit-continu/`](audit-continu/) |
+| 5 | [🔍 DFIR](#-forensique-et-réponse-à-incident-dfir) | Forensique & réponse | TrailScraper | [`dfir/`](dfir/) |
+| 6 | [💻 DevSecOps](#-devsecops--sécurité-du-développement) | Sécurité du code | Checkov · iam-lint | [`devsecops/`](devsecops/) |
+| 7 | [🪣 Audit S3](#-audit-des-buckets-s3) | Buckets S3 | — | [`audit-s3/`](audit-s3/) |
+| 8 | [🎓 Formation](#-formation) | Apprentissage | — | [`formation/`](formation/) |
+| 9 | [🤝 Contribuer](#-contribuer) | PR & open source | — | [`.github/`](.github/CONTRIBUTING.md) |
+| 10 | [📜 Licence](#-licence--copyright) | Apache-2.0 | — | [`LICENSE`](LICENSE) |
 
 ---
 
 ## 🗺️ Vue d'ensemble
 
-> Architecture logique de l'Arsenal : chaque domaine couvre une phase du cycle de sécurité AWS.
+> Architecture logique de l'Arsenal : chaque domaine couvre une phase du cycle de sécurité AWS
+> et dispose de son **dossier dédié** depuis la v1.1.0.
 
 ```mermaid
 flowchart LR
-    A["🛡️ ArsenalAWS"]:::core --> B["🛡️ Défensif"]:::def
-    A --> C["⚔️ Offensif"]:::off
-    A --> D["🟣 Purple Team"]:::pur
-    A --> E["🔄 Audit continu"]:::aud
-    A --> F["🔍 DFIR"]:::dfir
-    A --> G["💻 DevSecOps"]:::dev
+    A["🛡️ ArsenalAWS"]:::core --> B["🛡️ Défensif<br/>defensive/"]:::def
+    A --> C["⚔️ Offensif<br/>offensive/"]:::off
+    A --> D["🟣 Purple Team<br/>purple-team/"]:::pur
+    A --> E["🔄 Audit continu<br/>audit-continu/"]:::aud
+    A --> F["🔍 DFIR<br/>dfir/"]:::dfir
+    A --> G["💻 DevSecOps<br/>devsecops/"]:::dev
+    A --> H["🪣 Audit S3<br/>audit-s3/"]:::s3
+    A --> I["🎓 Formation<br/>formation/"]:::form
 
     B --> B1["Prowler · ScoutSuite · CloudMapper"]
     C --> C1["Pacu · CloudGoat"]
@@ -72,6 +77,8 @@ flowchart LR
     classDef aud fill:#0055A4,stroke:#FFFFFF,color:#FFFFFF
     classDef dfir fill:#006400,stroke:#FFFFFF,color:#FFFFFF
     classDef dev fill:#444444,stroke:#FFFFFF,color:#FFFFFF
+    classDef s3 fill:#B87333,stroke:#FFFFFF,color:#FFFFFF
+    classDef form fill:#0055A4,stroke:#FFFFFF,color:#FFFFFF
 ```
 
 ---
@@ -80,12 +87,13 @@ flowchart LR
 
 > **Objectif :** réduire la surface d'attaque et détecter les mauvaises configurations avant les attaquants.
 - *Hardening, évaluation de sécurité et inventaire des ressources AWS*.
+- 📂 **Dossier dédié :** [`defensive/`](defensive/README.md)
 
-| Outil | Usage |
-|-------|-------|
-| **Prowler** | Audit de conformité multi-frameworks (CIS, GDPR, HIPAA) |
-| **ScoutSuite** | Évaluation multi-cloud de la posture de sécurité |
-| **CloudMapper** | Visualisation et analyse de l'environnement AWS |
+| Outil | Usage | Fiche |
+|-------|-------|:-----:|
+| **Prowler** | Audit de conformité multi-frameworks (CIS, GDPR, HIPAA) | 🔜 |
+| **ScoutSuite** | Évaluation multi-cloud de la posture de sécurité | 🔜 |
+| **CloudMapper** | Visualisation et analyse de l'environnement AWS | 🔜 |
 
 ---
 
@@ -93,22 +101,25 @@ flowchart LR
 
 > **Objectif :** *simuler des attaques réelles pour valider les défenses en place*.
 - *Pentest et attaque des environnements AWS*.
+- 📂 **Dossier dédié :** [`offensive/`](offensive/README.md)
 
-| Outil | Usage |
-|-------|-------|
-| **Pacu** | Framework d'exploitation AWS post-exploitation |
-| **CloudGoat** | Scénarios d'environnements vulnérables par design |
+| Outil | Usage | Fiche |
+|-------|-------|:-----:|
+| **Pacu** | Framework d'exploitation AWS post-exploitation | 🔜 |
+| **CloudGoat** | Scénarios d'environnements vulnérables par design | 🔜 |
+
+> ⚠️ *Ces outils doivent être utilisés uniquement sur des environnements autorisés — voir [SECURITY.md](.github/SECURITY.md).*
 
 ---
 
 ## 🟣 Purple Team — Émulation Adversaire
 
 > **Objectif :** combiner attaque et défense pour mesurer l'efficacité réelle des détections.
-```markdown
+- 📂 **Dossier dédié :** [`purple-team/`](purple-team/README.md)
+
 - Exécution de techniques adversaires reproductibles avec **Atomic Red Team**.
 - Validation des règles de détection et des alertes CloudTrail / GuardDuty.
 - Boucle d'amélioration continue entre équipes offensive et défensive.
-```
 
 ```mermaid
 flowchart LR
@@ -124,61 +135,85 @@ flowchart LR
 ## 🔄 Audit de Sécurité Continu
 
 > **Objectif :** garantir une conformité permanente, pas seulement ponctuelle.
-```markdown
+- 📂 **Dossier dédié :** [`audit-continu/`](audit-continu/README.md)
+
 - **CloudCustodian** — règles de gouvernance et remédiation automatisée.
 - **Pacbot** — plateforme de conformité et de suivi des violations.
 - Intégration possible en CI/CD pour un monitoring en temps réel.
-```
 
 ---
 
 ## 🔍 Forensique et Réponse à Incident (DFIR)
 
 > **Objectif :** reconstituer les incidents et préparer la réponse.
+- 📂 **Dossier dédié :** [`dfir/`](dfir/README.md)
 
-| Outil | Usage |
-|-------|-------|
-| **TrailScraper** | Extraction et analyse des logs CloudTrail |
-| **CloudTracker** | Détection des privilèges IAM effectifs |
+| Outil | Usage | Fiche |
+|-------|-------|:-----:|
+| **TrailScraper** | Extraction et analyse des logs CloudTrail | 🔜 |
+| **CloudTracker** | Détection des privilèges IAM effectifs | 🔜 |
 
 ---
 
 ## 💻 DevSecOps — Sécurité du Développement
 
 > **Objectif :** déplacer la sécurité en amont du cycle de développement (*shift-left*).
-```markdown
+- 📂 **Dossier dédié :** [`devsecops/`](devsecops/README.md)
+
 - **iam-lint** — validation statique des politiques IAM.
 - **Checkov** — analyse Infrastructure-as-Code (Terraform, CloudFormation).
 - Intégration en pipeline : scan automatique à chaque *pull request*.
-```
 
 ---
 
 ## 🪣 Audit des Buckets S3
 
 > **Objectif :** éliminer la cause n°1 de fuites de données sur AWS.
-```markdown
+- 📂 **Dossier dédié :** [`audit-s3/`](audit-s3/README.md)
+
 - Détection des buckets publics et des permissions trop permissives.
 - Vérification du chiffrement au repos et des politiques de cycle de vie.
 - Contrôle de l'activation des logs d'accès serveur et du versioning.
-```
 
 ---
 
 ## 🎓 Formation
 
 > **Objectif :** monter en compétence sur la sécurité AWS de façon pratique.
-```markdown
+- 📂 **Dossier dédié :** [`formation/`](formation/README.md)
+
 - 📚 Ressources d'apprentissage et laboratoires guidés.
 - 🧪 Environnements d'entraînement sûrs (comptes sandbox dédiés).
 - 🏆 Exercices inspirés des certifications AWS Security Specialty.
+
+---
+
+## 🗂️ Structure du dépôt
+
+> Le dépôt est organisé en **8 domaines outils** depuis la v1.1.0 — détails complets dans [`structure.md`](structure.md).
+
+```text
+ArsenalAWS/
+├── README.md              # 📖 Vous êtes ici
+├── LICENSE                # 📜 Apache-2.0
+├── structure.md           # 📁 Organisation du dépôt
+├── defensive/             # 🛡️ Hardening, audit, inventaire
+├── offensive/             # ⚔️ Pentest & attaque
+├── purple-team/           # 🟣 Émulation adversaire
+├── audit-continu/         # 🔄 Conformité & monitoring
+├── dfir/                  # 🔍 Forensique & réponse à incident
+├── devsecops/             # 💻 Sécurité du développement
+├── audit-s3/              # 🪣 Audit des buckets S3
+├── formation/             # 🎓 Apprentissage
+└── .github/               # ⚙️ Gouvernance (contribution, sécurité, conduite)
 ```
 
 ---
 
 ## 🤝 Contribuer
+
 > Les contributions sont **bienvenues** !
-Envoyez une PR en veillant à ce que l'outil soit open source.
+> Consultez le guide complet : [`.github/CONTRIBUTING.md`](.github/CONTRIBUTING.md).
 
 ```mermaid
 flowchart LR
@@ -190,9 +225,10 @@ flowchart LR
 ```
 
 **Bonnes pratiques :**
-- Documentez chaque outil ajouté (*usage, prérequis, limites*).
-- Respectez la structure des sections existantes.
+- Documentez chaque outil ajouté (*usage, prérequis, limites*) dans le **dossier de son domaine**.
+- Respectez la structure des sections et des dossiers existants.
 - Vérifiez que la licence de l'outil est compatible *Apache-2.0*.
+- Pour les failles de sécurité, consultez [`SECURITY.md`](.github/SECURITY.md) — pas d'Issue publique.
 
 ---
 
