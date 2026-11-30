@@ -36,8 +36,8 @@ ArsenalAWS/
 │
 ├── README.md              # 📖 Documentation principale du projet
 ├── LICENSE                # 📜 Licence Apache-2.0
-├── structure.md           # 📁 Ce fichier — organisation du dépôt
-│
+├── docs/                  # 📁 Documentation du dépôt
+│   └── README.md         # 📁 Organisation  du dossier docs/        
 ├── defensive/             # 🛡️ Hardening, audit, inventaire
 │   └── README.md
 ├── offensive/             # ⚔️ Pentest & attaque
