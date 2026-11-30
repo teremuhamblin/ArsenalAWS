@@ -6,7 +6,7 @@
 
 [![Version](https://img.shields.io/badge/Version-1.1.0--pre--release-FF9900?style=for-the-badge&logo=git&logoColor=black)](#-historique-des-versions)
 [![Status](https://img.shields.io/badge/Status-Pre_release-orange?style=for-the-badge&logo=github&logoColor=white)](#)
-[![License](https://img.shields.io/badge/License-Apache_2.0-FF9900?style=for-the-badge&logo=apache&logoColor=black)](LICENSE)
+[![License](https://img.shields.io/badge/License-Apache_2.0-FF9900?style=for-the-badge&logo=apache&logoColor=black)](../LICENSE)
 
 *Document de référence : toute évolution de l'arborescence doit être reflétée ici.*
 
@@ -29,15 +29,19 @@
 
 ## 🌳 Arborescence
 
-> **Version 1.1.0 pre-release** : ajout des 8 dossiers outils par domaine.
+> **Version 1.1.0 pre-release** : dossiers outils par domaine, référentiel `OUTILS.md`
+> et documentation transversale regroupée dans `docs/`.
 
 ```text
 ArsenalAWS/
 │
 ├── README.md              # 📖 Documentation principale du projet
 ├── LICENSE                # 📜 Licence Apache-2.0
-├── docs/                  # 📁 Documentation du dépôt
-│   └── README.md         # 📁 Organisation  du dossier docs/        
+├── OUTILS.md              # 🧰 Référentiel complet des outils (natifs AWS + open source)
+│
+├── docs/                  # 📚 Documentation transversale du projet
+│   └── structure.md       # 📁 Ce fichier — organisation du dépôt
+│
 ├── defensive/             # 🛡️ Hardening, audit, inventaire
 │   └── README.md
 ├── offensive/             # ⚔️ Pentest & attaque
@@ -88,9 +92,10 @@ Chaque dossier contient un `README.md` d'amorçage avec : badge du domaine, tabl
 
 | Fichier | Emplacement | Rôle |
 |---------|-------------|------|
-| `README.md` | Racine | Présentation de l'Arsenal, sommaire, vue d'ensemble des domaines |
+| `README.md` | Racine | Présentation de l'Arsenal : sommaire, vue d'ensemble des domaines, référentiel outils, structure — en-tête avec badges harmonisés (version, licence, plateforme, langue) |
 | `LICENSE` | Racine | Texte intégral de la licence **Apache-2.0** |
-| `structure.md` | Racine | Documentation de l'organisation du dépôt (ce fichier) |
+| `OUTILS.md` | Racine | 🧰 **Référentiel transversal des outils** : natifs AWS et open source, couvrant Hardening, Conformité/CSPM, Pentest, DevSecOps et DFIR |
+| `structure.md` | `docs/` | Documentation de l'organisation du dépôt (ce fichier) |
 | `<domaine>/README.md` | 8 dossiers | Amorçage de chaque domaine outils (v1.1.0) |
 | `CONTRIBUTING.md` | `.github/` | Processus de contribution (fork → branche → PR → revue → merge) |
 | `SECURITY.md` | `.github/` | Procédure de divulgation responsable des failles |
@@ -104,7 +109,8 @@ Chaque dossier contient un `README.md` d'amorçage avec : badge du domaine, tabl
 
 | Élément | Convention | Exemple |
 |---------|------------|---------|
-| **Fichiers racine** | `MAJUSCULES.md` pour la gouvernance | `README.md`, `LICENSE` |
+| **Fichiers racine** | `MAJUSCULES.md` pour la gouvernance et les référentiels | `README.md`, `LICENSE`, `OUTILS.md` |
+| **Dossier documentation** | `docs/` pour la documentation transversale | `docs/structure.md` |
 | **Dossiers de domaine** | Minuscules, tirets | `defensive/`, `purple-team/`, `audit-continu/` |
 | **Documentation outil** | Un fichier `.md` par outil, minuscules, tirets | `prowler.md`, `atomic-red-team.md` |
 | **Workflows CI/CD** | `.github/workflows/<nom>.yml` | `lint-markdown.yml` |
@@ -118,7 +124,7 @@ Chaque dossier contient un `README.md` d'amorçage avec : badge du domaine, tabl
 
 ```mermaid
 flowchart LR
-    A["📦 v1.0.0<br/>Initiale"]:::done --> B["📦 v1.1.0<br/>Dossiers outils"]:::now
+    A["📦 v1.0.0<br/>Initiale"]:::done --> B["📦 v1.1.0<br/>Dossiers outils<br/>+ OUTILS.md<br/>+ docs/"]:::now
     B --> C["📦 v1.2.0<br/>Workflows CI/CD"]:::future
     C --> D["📦 v2.0.0<br/>Docs par outil"]:::future
 
@@ -129,9 +135,9 @@ flowchart LR
 
 | Version | Évolution | Statut |
 |---------|-----------|--------|
-| `v1.1.0` | Dossiers outils par domaine (8 domaines) | 🟡 **Pre-release — en cours** |
+| `v1.1.0` | Dossiers outils par domaine (8 domaines) + référentiel `OUTILS.md` + dossier `docs/` | 🟡 **Pre-release — en cours** |
 | `v1.2.0` | Workflows GitHub Actions (CI/CD, lint Markdown, validation des liens) | ⚪ Planifié |
-| `v2.0.0` | Documentation détaillée par outil (fiches complètes avec exemples) | ⚪ Planifié |
+| `v2.0.0` | Documentation détaillée par outil (fiches complètes avec exemples, éclatement d'`OUTILS.md` en fiches par domaine) | ⚪ Planifié |
 
 ---
 
@@ -139,7 +145,10 @@ flowchart LR
 
 | Version | Date | Changements |
 |---------|------|-------------|
-| `1.1.0-pre` | 2026-11-30 | 📂 Ajout des 8 dossiers outils par domaine avec `README.md` d'amorçage chacun |
+| `1.1.0-pre.4` | 2026-11-30 | 🎨 Synchronisation avec le README finalisé : badge Langue harmonisé (fond clair, texte noir, logo `googletranslate`), description README mise à jour |
+| `1.1.0-pre.3` | 2026-11-30 | 📚 Déplacement de `structure.md` vers `docs/` — création du dossier documentation transversale |
+| `1.1.0-pre.2` | 2026-11-30 | 🧰 Ajout du référentiel `OUTILS.md` à la racine (outils natifs AWS + open source sur 5 domaines) |
+| `1.1.0-pre.1` | 2026-11-30 | 📂 Ajout des 8 dossiers outils par domaine avec `README.md` d'amorçage chacun |
 | `1.0.0` | 2026-11-30 | 🎉 Structure initiale : `README.md`, `LICENSE`, `structure.md`, dossier `.github/` complet |
 
 ---
