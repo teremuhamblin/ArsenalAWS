@@ -1,13 +1,18 @@
 # 🛡️ Arsenal
-* **AWS Sécurité**
+### **AWS Sécurité**
+```text
+**Outils pour la sécurité AWS**
+```
+> **Défense · Offense · Audit**
 
-**Sélection d'outils open source pour la sécurité AWS** — Défense · Offense · Audit · DFIR
+</p>
 
-![Stars](https://badgen.net/github/stars/toniblyx/my-arsenal-of-aws-security-tools)
-![Forks](https://badgen.net/github/forks/toniblyx/my-arsenal-of-aws-security-tools)
-![License](https://badgen.net/github/license/toniblyx/my-arsenal-of-aws-security-tools)
+---
+---
 
-*Basé sur [My Arsenal of AWS Security Tools](https://github.com/toniblyx/my-arsenal-of-aws-security-tools)*
+![License](https://badgen.net/github/license/teremuhamblin/ArsenalAWS)
+
+*Basé sur l'**Arsenal de securite AWS**
 
 </div>
 
@@ -63,28 +68,18 @@ Hardening, évaluation de sécurité et inventaire.
 
 ### 🤝 Contribuer
 Les contributions sont bienvenues ! Envoyez une PR en veillant à ce que l'outil soit open source.
-flowchart LR
+```flowchart LR
     A[Fork] --> B[Branche] --> C[Modification] --> D[PR] --> E[Revue] --> F[Merge ✅]
+```
 
 ### 📜 Licence & Copyright
 <div align="center">
-Copyright © 2026 — Arsenal AWS Sécurité
-Distribué sous licence Apache-2.0.
-Crédit original : TheMadDoG.tmdg ⭐
+
+**Copyright © 2026 — Arsenal AWS Sécurité**
+
 </div>
 
-<!--
-Points clés de la refonte :
+- **Distribué sous licence Apache-2.0**.
+    - *Crédit original* : **TheMadDoG.tmdg** ⭐
 
-Entête centrée avec badges (stars, forks, licence) et crédit à la source.
-
-Sommaire intelligent : table avec émojis, ancres et objectif de chaque section.
-
-Mermaid : une vue d'ensemble de l'arsenal + un flux de contribution.
-
-Raccourci : les longues colonnes de badges (stars/watchers/issues par outil) sont supprimées ; seuls les outils majeurs sont conservés avec description et langage.
-
-Copyright : bloc final avec licence Apache-2.0 et attribution.
-
-Note : le README fourni était tronqué (coupé à iam-lint) ; si vous me transmettez les sections manquantes (Offensive complète, DFIR, Training, etc.), je les intégrerai au même format.
--->
+---
