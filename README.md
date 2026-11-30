@@ -19,7 +19,7 @@
 [![Last Commit](https://badgen.net/github/last-commit/teremuhamblin/ArsenalAWS?style=for-the-badge&icon=github&logoColor=red)](https://github.com/teremuhamblin/ArsenalAWS/commits)
 
 **Boîte à outils complète pour la sécurité des environnements AWS**
-* *Hardening · Pentest · Émulation adversaire · Conformité · Forensique · DevSecOps*
+*Hardening · Pentest · Émulation adversaire · Conformité · Forensique · DevSecOps*
 
 </div>
 
